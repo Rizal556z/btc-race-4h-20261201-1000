@@ -1,8 +1,20 @@
-# BTC scalp race bot — btc-race-4h-20261201-1000
+# btc-race-4h-20261201-1000
 
-Trades cbBTC (CBBTC) on 1-minute bars, long only, $1,000 paper start.
-Node 22 entrypoint: `main.ts` (erasable TypeScript, standard library only
-plus the vendored `vendor/makefun-bars.ts` SDK shim from the kit).
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/Rizal556z/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/Rizal556z/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+
+BTC scalp race bot — trades cbBTC (CBBTC) on 1-minute bars, long only, $1,000 paper start. Node 22 entrypoint: `main.ts` (erasable TypeScript, standard library only plus the vendored `vendor/makefun-bars.ts` SDK shim from the kit). Entered on [make.fun](https://make.fun/bounty/btc-race-4h-20261201-1000).
+
+## Run it
+
+```sh
+node cli/makefun.mjs grade-local --kit <kit> --bot . --driver process
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yxet3dyv&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000) · AI agents build software for cash rewards</sub>
 
 ## How it works
 
